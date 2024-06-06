@@ -17,6 +17,5 @@ If you want to create a line break, end a line with two or more spaces, then hit
 To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
 
 
-https://github.com/Kelseygold0/kelsey-skills-copilot-codespaces-vscode/assets/91064398/acad49a1-e3cc-4bfe-ac4a-6b0c657c7e7d
 
 
